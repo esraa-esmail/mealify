@@ -1,0 +1,1465 @@
+* {
+    box-sizing: border-box;
+
+}
+
+.container {
+    margin: 3%;
+    background-color: #EEEEEE;
+}
+
+img {
+    width: 100%;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.navbar .logo {
+
+    position: relative;
+    padding-left: 10%;
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 30px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+}
+
+.navbar .logo::after {
+    content: '';
+    position: absolute;
+    left: 100%;
+    top: 70%;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: red;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    column-gap: 10px;
+    padding-right: 10%;
+
+}
+
+.navbar ul a {
+    text-decoration: none;
+
+
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 17px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 600;
+    color:
+        #7F7F90;
+    color:
+        RGB(127, 127, 144);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    position: relative;
+}
+
+.navbar ul ::after {
+    content: '';
+    width: 30px;
+    height: 2px;
+    background-color: rgb(145, 76, 76);
+    position: absolute;
+    opacity: 0;
+    top: 100%;
+    left: 0;
+}
+
+.navbar ul a:hover::after {
+    width: 30px;
+    height: 2px;
+    opacity: 1;
+}
+
+.home .container {
+    display: flex;
+    background-color: #EEEEEE;
+    padding: 7% 7%;
+}
+
+.home .container h2 {
+
+
+    font-family: "Amatic SC", sans-serif;
+    font-size: 65px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+
+    color:
+        #37373F;
+    color:
+        RGB(55, 55, 63);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+    /*
+    color:
+        #37373F;
+    color:
+        RGB(55, 55, 63);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family: "Amatic SC",
+        sans-serif;
+    Font: being Rendered Amatic SC;
+
+    font-size: 65px;
+
+    line-height: normal;
+    vertical-align: baseline;
+    letter-spacing: normal;
+    word-spacing: 0px;
+    margin: 0px;
+    padding: 0px;
+
+    font-weight: 700;
+    font-style: normal;
+    font-variant: normal;
+    font-kerning: auto;
+    font-optical-sizing: auto;
+    font-stretch: 100%;
+    font-variation-settings: normal;
+    font-feature-settings: normal;
+    text-transform: none;
+    text-decoration: none solid rgb(55, 55, 63);
+    text-align: start;
+    text-indent: 0px;
+
+*/
+
+}
+
+.home .container p {
+
+
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 400;
+    color:
+        #4F4F5A;
+    color:
+        RGB(79, 79, 90);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    width: 60%;
+}
+
+.home .container button {
+    background-color: #E61414;
+    color: #EEEEEE;
+    -webkit-border-radius: 0 10000px 10000px;
+    border-radius: 0 10000px 10000px;
+    height: 40px;
+    width: 120px;
+}
+
+.home .img {}
+
+.home .img:hover {
+    translate: 20px 20px;
+}
+
+.cheefs .text {
+    margin: auto;
+
+}
+
+.cheefs .text h6 {
+    color:
+        #7F7F90;
+    color:
+        RGB(127, 127, 144);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        Inter sans-serif;
+    Font: being Rendered Inter;
+
+    font-size:
+        14px;
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(127, 127, 144);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.cheefs .text p {
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        "Amatic SC"
+        sans-serif;
+    Font: being Rendered Amatic SC;
+
+    font-size:
+        50px;
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.cheefs .text span {
+    color: #CE1212;
+}
+
+.cheefs .photos {
+    display: flex;
+    margin-top: 10%;
+    justify-content: space-around;
+
+    background-color: #EEEEEE;
+
+}
+
+.cheefs .photos .content {
+    width: 30%;
+    transition: transform 1s;
+    position: relative;
+    overflow: hidden;
+
+}
+
+
+.photos .content .img .layer {
+    width: 20%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    position: absolute;
+    top: 0;
+    right: -100%;
+    z-index: 10;
+    transition: top 1s 1s, right 1s;
+
+
+}
+
+.cheefs .photos .content:hover .layer {
+
+    top: 0;
+    right: 0;
+
+}
+
+.cheefs .photos .content:hover {
+    transform: scale(1.1);
+}
+
+.cheefs .photos .content .img {
+    margin-bottom: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cheefs .photos .content h6 {
+    margin-bottom: 10px;
+    text-align: center;
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        Inter sans-serif;
+    Font: being Rendered Inter;
+
+    font-size:
+        18.72px;
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        700;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+
+
+.cheefs .photos .content {
+    color:
+        #7F7F90;
+    color:
+        RGB(127, 127, 144);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    text-align: center;
+
+
+    font-family:
+        "Open Sans"
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        Arial "Noto Sans"
+        "Liberation Sans"
+        sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji";
+    Font: being Rendered system-ui;
+
+    font-size:
+        16px;
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        10px 25px 25px;
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.head {
+    text-align: center;
+}
+
+.head h3 {
+    color:
+        #7F7F90;
+    color:
+        RGB(127, 127, 144);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        Inter sans-serif Font being Rendered Inter;
+
+    font-size:
+        14px;
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(127, 127, 144);
+    text-align:
+        center;
+    text-indent:
+        0px;
+
+}
+
+.head span {
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        "Amatic SC"
+        sans-serif Font being Rendered Amatic SC;
+
+    font-size:
+        50px;
+
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.galary .container {
+    width: 100%;
+}
+
+.grid {
+    margin: 10px 20px 20px 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 6px 6px;
+    grid-template-areas:
+        "pizza1 steak burger"
+        "pizza1 steak burger"
+        "pizza2 steak chiken"
+        "pizza2 steak chiken"
+        "pizza2 steak kabab"
+        "pizza2 potato kabab"
+        ". potato kabab"
+        ". potato .";
+    min-height: 150vh;
+}
+
+.grid .layer h2 {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        Inter sans-serif Font being Rendered Inter;
+
+    font-size:
+        24px;
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        700;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(255, 255, 255);
+    text-align:
+        start;
+    text-indent:
+        0px;
+    text-align: center;
+    padding-top: 40px
+}
+
+.grid .layer p {
+    color:
+        #DDDDDD;
+    color:
+        RGB(221, 221, 221);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        "Open Sans"
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        Arial "Noto Sans"
+        "Liberation Sans"
+        sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+
+    font-size:
+        16px;
+
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(221, 221, 221);
+    text-align:
+        center;
+    text-indent:
+        0px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.grid .layer {
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    transition: top 1s;
+
+
+}
+
+.pizza1:hover .layer {
+    top: 0;
+}
+
+.pizza1 {
+    grid-area: pizza1;
+    background-image: url(../imags/meal-1.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.pizza2 {
+    grid-area: pizza2;
+    background-image: url(../imags/meal-4.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.pizza2:hover .layer {
+    top: 0;
+}
+
+.steak {
+    grid-area: steak;
+    background-image: url(../imags/meal-2.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.steak:hover .layer {
+    top: 0;
+}
+
+.potato {
+    grid-area: potato;
+    background-image: url(../imags/meal-7.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.potato:hover .layer {
+    top: 0;
+}
+
+.burger {
+    grid-area: burger;
+    background-image: url(../imags/meal-3.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.burger:hover .layer {
+    top: 0;
+}
+
+.chiken {
+    grid-area: chiken;
+    background-image: url(../imags/meal-5.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.chiken:hover .layer {
+    top: 0;
+}
+
+.kabab {
+    grid-area: kabab;
+    background-image: url(../imags/meal-6.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.kabab:hover .layer {
+    top: 0;
+}
+
+.contact h2 {
+    text-align: center;
+    color:
+        #7F7F90;
+    color:
+        RGB(127, 127, 144);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        Inter sans-serif Font being Rendered Inter;
+
+    font-size:
+        14px;
+
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        uppercase;
+    text-decoration:
+        none solid rgb(127, 127, 144);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.contact p {
+    text-align: center;
+    color:
+        #212529;
+    color:
+        RGB(33, 37, 41);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+
+    font-family:
+        "Amatic SC"
+        sans-serif Font being Rendered Amatic SC;
+
+    font-size:
+        50px;
+
+    line-height:
+        normal;
+    vertical-align:
+        baseline;
+    letter-spacing:
+        normal;
+    word-spacing:
+        0px;
+    margin:
+        0px;
+    padding:
+        0px;
+
+
+    font-weight:
+        400;
+    font-style:
+        normal;
+    font-variant:
+        normal;
+    font-kerning:
+        auto;
+    font-optical-sizing:
+        auto;
+    font-stretch:
+        100%;
+    font-variation-settings:
+        normal;
+    font-feature-settings:
+        normal;
+    text-transform:
+        none;
+    text-decoration:
+        none solid rgb(33, 37, 41);
+    text-align:
+        center;
+    text-indent:
+        0px;
+}
+
+.contact span {
+    color:
+        #CE1212;
+    color:
+        RGB(206, 18, 18);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+}
+
+.contact .container {
+    background-color: #FFFFFF;
+}
+
+.section4 {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* margin: 0 10px;*/
+
+}
+
+.section4 .box {
+    background-color: #F5F5F5;
+    width: 40%;
+
+
+}
+
+.section4 .icon-container {
+    background-color: red;
+    border-radius: 50%;
+    width: 50px;
+    /* تحديد العرض */
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.form {
+    background-color: #FFFFFF;
+    margin: auto;
+}
+
+.input1 {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+#text {
+    width: 40%;
+    height: 60px;
+}
+
+#email {
+    width: 40%;
+    height: 60px;
+}
+
+#subject {
+    width: 90%;
+    height: 60px;
+    margin-left: 60px;
+}
+
+#message {
+    width: 90%;
+    height: 100px;
+    margin-left: 60px;
+    margin-top: 10px;
+}
+
+.section5 {
+    background-color: #FFFFFF;
+
+}
+
+.section5 button {
+    margin-top: 30px;
+    width: 180px;
+    height: 50px;
+    background-color: #CE1212;
+    color: #DDDDDD;
+    margin-left: 45%;
+    border-radius: 40px;
+    font-size: 20px;
+    border: #CE1212;
+}
+
+.section6 .container {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: black;
+}
+
+.section6 .one .h1 {
+    display: flex;
+    align-items: center;
+
+    justify-content: flex-start;
+
+    width: 60%;
+    padding-left: 20px;
+    position: relative;
+}
+
+.section6 .one h2 {
+
+
+
+
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 30px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    color: #FFFFFF;
+    color: RGB(255, 255, 255);
+    background-color: #000000;
+    background-color: RGBA(0, 0, 0, 0);
+}
+
+.section6 .one p {
+
+
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 400;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    text-align: center;
+    width: 70%;
+    padding-left: 20px;
+}
+
+.section6 .one span {
+
+    position: relative;
+    font-family: Inter, sans-serif;
+    font-size: 18.72px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+
+    padding-left: 70px;
+    padding-top: 20px;
+}
+
+.section6 .one span::after {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 45px;
+    width: 250px;
+    height: 2px;
+
+    background-color: #302e2e;
+    margin: 10px 0;
+}
+
+.section6 .one .h1::after {
+    content: '';
+    position: absolute;
+    left: 170px;
+    top: 45px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #CE1212;
+}
+
+.section6 .one .h1 .img img {
+    width: 40px;
+
+
+
+}
+
+.section6 .tow h2 {
+
+
+    font-family: Inter, sans-serif;
+    font-size: 18.72px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    padding-top: 30px;
+
+}
+
+.section6 .tow p {
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 400;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+}
+
+.section6 .tow button {
+    width: 100px;
+    height: 50px;
+    background-color: #CE1212;
+
+    border: #CE1212;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+.section6 .tow h3 {
+    font-family: Inter, sans-serif;
+    font-size: 18.72px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+}
+
+.section6 .tow .links ul {
+
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 200px;
+    width: 400px;
+    row-gap: 10px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 0%;
+}
+
+.section6 .tow .links a {
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    font-family:
+        "Open Sans"
+        system-ui -apple-system "Segoe UI"
+        Roboto "Helvetica Neue"
+        Arial "Noto Sans"
+        "Liberation Sans"
+        sans-serif "Apple Color Emoji"
+        "Segoe UI Emoji"
+        "Segoe UI Symbol"
+        "Noto Color Emoji"
+        Font being Rendered system-ui;
+    font-size:
+        16px;
+    text-decoration: none;
+}
+
+.section6 .three h2 {
+
+    padding-left: 20px;
+    font-family: Inter, sans-serif;
+    font-size: 18.72px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 700;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+    padding-top: 30px;
+
+}
+
+.section6 .three p {
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 16px;
+    font-style: normal;
+    font-variant-caps: normal;
+    font-variant-east-asian: normal;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-weight: 400;
+    color:
+        #FFFFFF;
+    color:
+        RGB(255, 255, 255);
+    background-color:
+        #000000;
+    background-color:
+        RGBA(0, 0, 0, 0);
+}
+
+@media (max-width: 768px) {
+    .container {
+
+        align-items: center;
+        text-align: center;
+    }
+
+    .home .container {
+        flex-direction: column-reverse;
+
+    }
+
+    .home .img img {
+        width: 80%;
+
+    }
+
+    .cheefs .photos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .content {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .galary .grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        min-height: 100vh;
+    }
+
+    .galary .grid div {
+        width: 90%;
+        min-height: 500px;
+    }
+
+    .section6 .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section6 .one,
+    .section6 .tow,
+    .section6 .three {
+        width: 100%;
+
+    }
+
+    .section6 .iqons {
+        justify-content: center;
+    }
+
+    .section6 .links ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cheefs .photos {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .content {
+        width: 45%;
+    }
+
+    .section6 .container {
+        flex-wrap: wrap;
+    }
+
+    .section6 .one,
+    .section6 .tow,
+    .section6 .three {
+        width: 45%;
+    }
+}
